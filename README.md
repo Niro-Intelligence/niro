@@ -106,6 +106,17 @@ The map stays on your computer, and questions are answered there. Some things ar
 The full list is in [What leaves your machine](https://help.niroai.dev/cli/what-leaves-your-machine/).
 See also the [privacy policy](https://niro.ai/privacy) and [terms](https://niro.ai/terms).
 
+## Niro on the web
+
+This page is about Niro on your computer. Niro also has a web version, which you connect to your
+repositories:
+
+- **Code review:** reviews your pull requests and shows which code in your other repositories a change
+  could break. [See how it works](https://niro.ai/code-review)
+
+The web version handles code differently from the setup on this page. See the
+[privacy policy](https://niro.ai/privacy).
+
 ## Guides
 
 All guides are on [help.niroai.dev](https://help.niroai.dev/cli/). They also ship inside the package:
