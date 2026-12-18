@@ -55,7 +55,7 @@ add this to the agent's MCP settings:
 }
 ```
 
-The server lists no tools until `niro start` has signed you in and downloaded the engine.
+Before `niro start`, the server still lists its tools, and a call to one says to run `niro start` first.
 
 ## How it works
 
