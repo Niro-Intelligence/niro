@@ -78,6 +78,7 @@ the map on your computer. After you edit files, the background watcher rebuilds 
 | `find_api_endpoints` | The REST endpoints the code exposes, and the method that handles each |
 | `get_service_topology` | Which service calls which, over HTTP or events |
 | `get_data_resource_usage` | What reads, writes or deletes one table, collection, cache or queue |
+| `find_reusable_code` | Methods already in your code that may do what the agent is about to write |
 | `mark_task_complete` | Records what Niro did in a task, for the line shown at the end |
 
 None of them changes your code. More detail is in the
@@ -85,7 +86,7 @@ None of them changes your code. More detail is in the
 
 ## What it supports
 
-- **Languages:** Java, Kotlin, JavaScript, TypeScript, Python, C#, Go, PHP, Ruby, Swift, Rust, C and C++.
+- **Languages:** Java, Kotlin, JavaScript, TypeScript, Python, C#, Go, PHP, Ruby, Swift, Rust, C, C++, Perl and PL/SQL.
 - **Computers:** macOS and Linux (Intel and ARM), and Windows on Intel.
 - **Coding agents:** Claude Code, Claude Desktop, Cursor, Windsurf, VS Code (GitHub Copilot), Codex,
   Gemini CLI, GitHub Copilot CLI, Factory, Goose, OpenCode, Cline, Kiro and Antigravity.

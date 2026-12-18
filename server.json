@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.niro/niro",
+  "title": "Niro: code map for coding agents",
+  "description": "Map of your code for coding agents: callers, endpoints, service calls and table use, built locally.",
+  "websiteUrl": "https://niro.ai",
+  "repository": { "url": "https://github.com/Niro-Intelligence/niro", "source": "github" },
+  "version": "2.6.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@niroai/niro",
+      "version": "2.6.1",
+      "runtimeHint": "npx",
+      "transport": { "type": "stdio" },
+      "packageArguments": [
+        { "type": "positional", "value": "mcp" },
+        { "type": "positional", "value": "serve" }
+      ],
+      "environmentVariables": [
+        { "name": "NIRO_MCP_MODE", "description": "Answer from the engine on this computer.", "value": "local" }
+      ]
+    }
+  ]
+}
