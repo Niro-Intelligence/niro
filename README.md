@@ -84,6 +84,15 @@ the map on your computer. After you edit files, the background watcher rebuilds 
 None of them changes your code. More detail is in the
 [MCP tools reference](https://help.niroai.dev/cli/reference-mcp-tools/).
 
+## Find Niro in MCP directories
+
+[![Niro on Glama](https://glama.ai/mcp/servers/Niro-Intelligence/niro/badges/score.svg)](https://glama.ai/mcp/servers/Niro-Intelligence/niro)
+[![Niro on MCP.so](https://mcp.so/api/badge/server/niro-code-map-for-coding-agents.svg)](https://mcp.so/servers/niro-code-map-for-coding-agents)
+
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers/ai.niro%2Fniro/versions/latest): `ai.niro/niro`
+- [Glama](https://glama.ai/mcp/servers/Niro-Intelligence/niro): browse Niro's tools and quality score, and try it online with Glama's MCP Inspector
+- [MCP.so](https://mcp.so/servers/niro-code-map-for-coding-agents)
+
 ## What it supports
 
 - **Languages:** Java, Kotlin, JavaScript, TypeScript, Python, C#, Go, PHP, Ruby, Swift, Rust, C, C++, Perl and PL/SQL.
