@@ -1,11 +1,19 @@
 {
   "name": "niro",
   "displayName": "Niro",
-  "version": "2.6.1",
   "description": "Gives Claude a map of your code, built on your machine: who calls a function, REST endpoints and their handlers, which service calls which, what reads or writes each table, and existing methods to reuse.",
-  "author": { "name": "Niro Intelligence Ltd", "url": "https://niro.ai" },
+  "author": {
+    "name": "Niro Intelligence Ltd",
+    "url": "https://niro.ai"
+  },
   "homepage": "https://niro.ai",
   "repository": "https://github.com/Niro-Intelligence/niro",
   "license": "MIT",
-  "keywords": ["code-intelligence", "call-graph", "impact-analysis", "microservices", "mcp"]
+  "keywords": [
+    "code-intelligence",
+    "call-graph",
+    "impact-analysis",
+    "microservices",
+    "mcp"
+  ]
 }

@@ -1,8 +1,0 @@
-{
-  "name": "niro-claude-plugin",
-  "private": true,
-  "description": "Pins the npm package the plugin's MCP server runs.",
-  "dependencies": {
-    "@niroai/niro": "2.6.1"
-  }
-}
