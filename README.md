@@ -38,6 +38,19 @@ you have used for a while, you can normally start straight away. New GitHub acco
 addresses (Gmail, Outlook, Yahoo and similar) may wait for our approval first. If it takes long, write to
 [ask@niro.ai](mailto:ask@niro.ai).
 
+### Add Niro to Claude Code or Cursor in one step
+
+`niro start` connects your coding agents for you. To add only the MCP server instead:
+
+- **Claude Code:** install the Niro plugin from this repository (Claude Code 2.1.275 or later):
+  ```
+  /plugin install niro --marketplace Niro-Intelligence/niro
+  ```
+  In an older Claude Code, run `/plugin marketplace add Niro-Intelligence/niro`, then `/plugin install niro@niro`.
+- **Cursor:** [![Add Niro to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=niro&config=eyJjb21tYW5kIjoibnB4IiwiYXJncyI6WyIteSIsIkBuaXJvYWkvbmlyb0BsYXRlc3QiLCJtY3AiLCJzZXJ2ZSJdLCJlbnYiOnsiTklST19NQ1BfTU9ERSI6ImxvY2FsIn19)
+
+Either way, run `niro start` once before the first question: until then each tool says it is needed.
+
 ### Add the MCP server by hand
 
 `niro start` does this for you. If your agent is not in the list below, run `niro start` once and then

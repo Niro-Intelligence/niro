@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "niro": {
+      "command": "npx",
+      "args": ["-y", "@niroai/niro@2.6.1", "mcp", "serve"],
+      "env": { "NIRO_MCP_MODE": "local" }
+    }
+  }
+}

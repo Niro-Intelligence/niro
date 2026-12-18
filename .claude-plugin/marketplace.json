@@ -1,0 +1,15 @@
+{
+  "name": "niro",
+  "description": "Niro's plugin for Claude Code: a map of your code, built on your machine.",
+  "owner": {
+    "name": "Niro Intelligence Ltd",
+    "url": "https://niro.ai"
+  },
+  "plugins": [
+    {
+      "name": "niro",
+      "source": "./plugins/niro",
+      "description": "A map of your code for Claude: callers, endpoints, service calls, table use and reusable methods, built on your machine."
+    }
+  ]
+}
