@@ -13,6 +13,9 @@ None of them changes your code.
 One MCP server, started on your computer with `npx -y @niroai/niro@2.6.1 mcp serve`. The version is fixed, so the code
 you run is the code the directory checked; a new version of Niro arrives as an update of this plugin.
 
+When you install the plugin, Claude Code also installs `@niroai/niro` 2.6.1 and its one dependency, `commander` 12.1.0,
+from `package-lock.json` in this folder, which fixes both to the exact files the directory checked.
+
 ## Install
 
 Add **Niro** from the plugin directory in Claude Code (`/plugin`).
