@@ -1,5 +1,5 @@
 {
-  "name": "niroai",
+  "name": "niro",
   "displayName": "Niro",
   "version": "1.0.0",
   "description": "Gives Claude a map of your code, built on your machine: who calls a function, REST endpoints and their handlers, which service calls which, what reads or writes each table, and existing methods to reuse.",
@@ -11,15 +11,6 @@
   "repository": "https://github.com/Niro-Intelligence/niro",
   "license": "MIT",
   "icon": ".claude-plugin/icon.png",
-  "network": {
-    "hosts": [
-      "registry.npmjs.org",
-      "aiorchestrator.niroai.dev",
-      "aiassistant.niroai.dev",
-      "billing.cloud.niroai.dev",
-      "audit.cloud.niroai.dev"
-    ]
-  },
   "keywords": [
     "code-intelligence",
     "call-graph",
